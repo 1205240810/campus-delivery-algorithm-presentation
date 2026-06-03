@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+~$*
+preview/
+pdf_visual_pages/
+debug/

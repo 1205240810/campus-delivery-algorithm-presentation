@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>六份数据在线可视化总览</title>
+  <style>
+    :root {
+      --bg: #edf5ef;
+      --ink: #182624;
+      --muted: #5a6b66;
+      --accent: #2c8a62;
+      --line: rgba(24, 38, 36, 0.12);
+      --panel: rgba(252, 255, 252, 0.9);
+      --shadow: 0 18px 40px rgba(29, 42, 34, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(44, 138, 98, 0.18), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(29, 90, 110, 0.16), transparent 24%),
+        linear-gradient(180deg, #f8fcf9 0%, var(--bg) 100%);
+      min-height: 100vh;
+    }
+    .page { max-width: 1280px; margin: 0 auto; padding: 32px 24px 56px; }
+    .hero {
+      padding: 28px;
+      border-radius: 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: clamp(30px, 5vw, 52px); line-height: 1.02; letter-spacing: -0.04em; max-width: 10ch; }
+    .hero p { margin: 14px 0 0; color: var(--muted); max-width: 72ch; line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .badge {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(44, 138, 98, 0.14);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    h2 { margin: 14px 0 6px; font-size: 28px; letter-spacing: -0.03em; }
+    .sub { margin: 0 0 16px; color: var(--muted); line-height: 1.6; }
+    dl { display: grid; gap: 10px; margin: 0; }
+    dl div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    dt { color: var(--muted); }
+    dd { margin: 0; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <h1>六份数据在线可视化总览</h1>
+      <p>这里汇总了 6 份订单数据在在线策略下的求解结果。每张卡片都可以点开，查看在线等待/发车决策、配送批次和路径图。</p>
+    </section>
+    <section class="grid">
+      <a class="card" href="cdut_cdut-Wednesday_online_report.html">
+          <div class="badge">CDUT</div>
+          <h2>cdut-Wednesday.txt</h2>
+          <p class="sub">点击进入在线调度可视化页面，查看在线决策日志、配送批次与路径图。</p>
+          <dl>
+            <div><dt>在线最少外卖员</dt><dd>31</dd></div>
+            <div><dt>订单总数</dt><dd>861</dd></div>
+            <div><dt>决策总数</dt><dd>1278</dd></div>
+            <div><dt>等待次数</dt><dd>743</dd></div>
+            <div><dt>发车次数</dt><dd>535</dd></div>
+            <div><dt>最大同时在岗</dt><dd>31</dd></div>
+            <div><dt>高峰窗口</dt><dd>18:00 - 18:09</dd></div>
+            <div><dt>高峰窗口订单</dt><dd>44</dd></div>
+          </dl>
+        </a>
+<a class="card" href="cdut_cdut-monday_online_report.html">
+          <div class="badge">CDUT</div>
+          <h2>cdut-monday.txt</h2>
+          <p class="sub">点击进入在线调度可视化页面，查看在线决策日志、配送批次与路径图。</p>
+          <dl>
+            <div><dt>在线最少外卖员</dt><dd>25</dd></div>
+            <div><dt>订单总数</dt><dd>850</dd></div>
+            <div><dt>决策总数</dt><dd>1093</dd></div>
+            <div><dt>等待次数</dt><dd>557</dd></div>
+            <div><dt>发车次数</dt><dd>536</dd></div>
+            <div><dt>最大同时在岗</dt><dd>25</dd></div>
+            <div><dt>高峰窗口</dt><dd>12:51 - 13:00</dd></div>
+            <div><dt>高峰窗口订单</dt><dd>33</dd></div>
+          </dl>
+        </a>
+<a class="card" href="cdut_cdut-tuesday_online_report.html">
+          <div class="badge">CDUT</div>
+          <h2>cdut-tuesday.txt</h2>
+          <p class="sub">点击进入在线调度可视化页面，查看在线决策日志、配送批次与路径图。</p>
+          <dl>
+            <div><dt>在线最少外卖员</dt><dd>25</dd></div>
+            <div><dt>订单总数</dt><dd>839</dd></div>
+            <div><dt>决策总数</dt><dd>1022</dd></div>
+            <div><dt>等待次数</dt><dd>495</dd></div>
+            <div><dt>发车次数</dt><dd>527</dd></div>
+            <div><dt>最大同时在岗</dt><dd>25</dd></div>
+            <div><dt>高峰窗口</dt><dd>12:56 - 13:05</dd></div>
+            <div><dt>高峰窗口订单</dt><dd>34</dd></div>
+          </dl>
+        </a>
+<a class="card" href="npu_npu-Wednesday_online_report.html">
+          <div class="badge">NPU</div>
+          <h2>npu-Wednesday.txt</h2>
+          <p class="sub">点击进入在线调度可视化页面，查看在线决策日志、配送批次与路径图。</p>
+          <dl>
+            <div><dt>在线最少外卖员</dt><dd>20</dd></div>
+            <div><dt>订单总数</dt><dd>786</dd></div>
+            <div><dt>决策总数</dt><dd>1168</dd></div>
+            <div><dt>等待次数</dt><dd>722</dd></div>
+            <div><dt>发车次数</dt><dd>446</dd></div>
+            <div><dt>最大同时在岗</dt><dd>20</dd></div>
+            <div><dt>高峰窗口</dt><dd>18:51 - 19:00</dd></div>
+            <div><dt>高峰窗口订单</dt><dd>42</dd></div>
+          </dl>
+        </a>
+<a class="card" href="npu_npu-monday_online_report.html">
+          <div class="badge">NPU</div>
+          <h2>npu-monday.txt</h2>
+          <p class="sub">点击进入在线调度可视化页面，查看在线决策日志、配送批次与路径图。</p>
+          <dl>
+            <div><dt>在线最少外卖员</dt><dd>25</dd></div>
+            <div><dt>订单总数</dt><dd>801</dd></div>
+            <div><dt>决策总数</dt><dd>977</dd></div>
+            <div><dt>等待次数</dt><dd>405</dd></div>
+            <div><dt>发车次数</dt><dd>572</dd></div>
+            <div><dt>最大同时在岗</dt><dd>25</dd></div>
+            <div><dt>高峰窗口</dt><dd>18:51 - 19:00</dd></div>
+            <div><dt>高峰窗口订单</dt><dd>51</dd></div>
+          </dl>
+        </a>
+<a class="card" href="npu_npu-tuesday_online_report.html">
+          <div class="badge">NPU</div>
+          <h2>npu-tuesday.txt</h2>
+          <p class="sub">点击进入在线调度可视化页面，查看在线决策日志、配送批次与路径图。</p>
+          <dl>
+            <div><dt>在线最少外卖员</dt><dd>19</dd></div>
+            <div><dt>订单总数</dt><dd>785</dd></div>
+            <div><dt>决策总数</dt><dd>1314</dd></div>
+            <div><dt>等待次数</dt><dd>817</dd></div>
+            <div><dt>发车次数</dt><dd>497</dd></div>
+            <div><dt>最大同时在岗</dt><dd>19</dd></div>
+            <div><dt>高峰窗口</dt><dd>18:51 - 19:00</dd></div>
+            <div><dt>高峰窗口订单</dt><dd>36</dd></div>
+          </dl>
+        </a>
+    </section>
+  </div>
+</body>
+</html>
